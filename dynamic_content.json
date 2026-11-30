@@ -144,6 +144,14 @@
     "enabled": false
   },
   {
+    "title_hindi": "वीरभद्र और माँ काली की पावन कथा",
+    "title": "The Sacred Katha of Veerabhadra & Maa Kali",
+    "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/veerbhadra_kali_maa_en.html",
+    "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/veerbhadra_kali_maa_hi.html",
+    "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/veerbhadra_kali_maa_banner.webp",
+    "enabled": true
+  },
+  {
     "title_hindi": "माँ बगलामुखी माता की पावन कथा",
     "title": "The Sacred Katha of Maa Baglamukhi",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/baglamukhi_mata_en.html",
