@@ -144,6 +144,14 @@
     "enabled": false
   },
   {
+    "title_hindi": "गजेंद्र मोक्ष की कथा",
+    "title": "The Katha of Gajendra Moksha",
+    "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/gajendra_katha_en.html",
+    "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/gajendra_katha_hi.html",
+    "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/gajendra_katha_banner.webp",
+    "enabled": true
+  },
+  {
     "title_hindi": "वीरभद्र और माँ काली की पावन कथा",
     "title": "The Sacred Katha of Veerabhadra & Maa Kali",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/veerbhadra_kali_maa_en.html",
@@ -221,7 +229,7 @@
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/30_hindu_facts_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/30_hindu_facts_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/knowledge_fact_surprise.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "title": "Amazing Forms of Shri Krishna",
@@ -237,7 +245,7 @@
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/hindu_symbols_secrets_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/hindu_symbols_secrets_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/hindu_dharam_secret_banner.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "title": "Amazing Mythological Tales",
