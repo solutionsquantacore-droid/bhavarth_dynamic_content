@@ -149,7 +149,7 @@
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/maa_shabri_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/maa_shabri_katha_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/maa_shabri_banner.webp",
-    "enabled": false
+    "enabled": true
   },
   {
     "title_hindi": "माँ चामुण्डा की पवित्र कथा",
