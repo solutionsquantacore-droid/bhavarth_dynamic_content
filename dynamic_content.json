@@ -144,6 +144,14 @@
     "enabled": false
   },
   {
+    "title_hindi": "माँ चामुण्डा की पवित्र कथा",
+    "title": "The sacred story of Maa Chamunda",
+    "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/chand_mund_katha_en.html",
+    "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/chand_mund_katha_hi.html",
+    "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/chand_mund_banner.webp",
+    "enabled": true
+  },
+  {
     "title_hindi": "गजेंद्र मोक्ष की कथा",
     "title": "The Katha of Gajendra Moksha",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/gajendra_katha_en.html",
