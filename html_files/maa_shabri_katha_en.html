@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Maa Shabri & Lord Shri Rama – A Timeless Story of Pure Devotion and Love | Bhavarth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #9a3412;
+            --primary-dark: #7c2d12;
+            --primary-deep: #431407;
+            --secondary: #c2410c;
+            --accent: #ea580c;
+            --gold: #d97706;
+            --gold-glow: #f59e0b;
+            --gold-light: #fffbeb;
+            --gold-border: #fcd34d;
+            --bg-color: #fdfaf6;
+            --card-bg: #ffffff;
+            --text-main: #29180d;
+            --text-muted: #6b5b53;
+            --border-color: #ffedd5;
+            --border-card: #fed7aa;
+            --highlight-bg: #fff7ed;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.8;
+            padding: 16px;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        /* Hero Banner */
+        .hero-banner {
+            width: 100%;
+            height: auto;
+            border-radius: 18px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 26px rgba(154, 52, 18, 0.18);
+            display: block;
+            object-fit: cover;
+            border: 1.5px solid rgba(217, 119, 6, 0.45);
+        }
+
+        /* Header Card */
+        .header-card {
+            background: linear-gradient(135deg, #431407, #7c2d12, #c2410c);
+            color: white;
+            border-radius: 20px;
+            padding: 26px 20px;
+            text-align: center;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 28px rgba(154, 52, 18, 0.28);
+            border: 1.5px solid var(--gold);
+        }
+
+        .header-card .app-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.16);
+            color: #fef08a;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            border: 1px solid rgba(254, 240, 138, 0.35);
+        }
+
+        .header-card h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            line-height: 1.4;
+            margin-bottom: 10px;
+            color: #ffffff;
+            font-weight: 800;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+        }
+
+        .header-card .devotional-chant {
+            font-size: 15px;
+            font-weight: 700;
+            color: #fde047;
+            margin-bottom: 12px;
+            line-height: 1.6;
+            letter-spacing: 0.5px;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+        }
+
+        .header-card p {
+            font-size: 14.5px;
+            opacity: 0.96;
+            line-height: 1.75;
+            color: #ffedd5;
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+
+        .header-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Content Card */
+        .content-card {
+            background-color: var(--card-bg);
+            border-radius: 18px;
+            padding: 22px 20px;
+            margin-bottom: 24px;
+            box-shadow: 0 6px 20px rgba(154, 52, 18, 0.06);
+            border: 1px solid var(--border-card);
+            border-top: 4px solid var(--secondary);
+            position: relative;
+        }
+
+        .badge-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+        }
+
+        .part-number {
+            background: var(--primary);
+            color: white;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 3px 12px;
+            border-radius: 12px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .part-category {
+            font-size: 12.5px;
+            color: var(--secondary);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .section-image {
+            width: 100%;
+            height: auto;
+            border-radius: 14px;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(217, 119, 6, 0.3);
+            display: block;
+            object-fit: cover;
+        }
+
+        .section-title {
+            font-family: 'Cinzel', serif;
+            color: var(--primary);
+            font-size: 20px;
+            font-weight: 800;
+            line-height: 1.45;
+            margin-bottom: 14px;
+            border-bottom: 1.5px dashed var(--border-card);
+            padding-bottom: 10px;
+        }
+
+        .section-desc {
+            font-size: 15px;
+            color: var(--text-main);
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        .section-desc p {
+            margin-bottom: 12px;
+        }
+
+        .section-desc p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Highlight Notice Box */
+        .highlight-notice {
+            background: var(--gold-light);
+            border-left: 4px solid var(--gold);
+            border-radius: 10px;
+            padding: 12px 16px;
+            font-size: 14px;
+            color: #78350f;
+            line-height: 1.7;
+            margin: 14px 0;
+            border-top: 1px solid #fde68a;
+            border-bottom: 1px solid #fde68a;
+            border-right: 1px solid #fde68a;
+        }
+
+        /* Dialogue Box */
+        .dialogue-box {
+            background: #fff7ed;
+            border-left: 4px solid var(--secondary);
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin: 12px 0;
+            font-style: italic;
+            color: #431407;
+        }
+
+        .dialogue-speaker {
+            font-weight: 700;
+            color: var(--primary);
+            font-style: normal;
+            display: block;
+            margin-bottom: 4px;
+            font-size: 13.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Navadha Bhakti Cards */
+        .bhakti-card {
+            background: #fffaf5;
+            border: 1px solid var(--border-card);
+            border-radius: 12px;
+            padding: 12px 14px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .bhakti-num {
+            background: linear-gradient(135deg, var(--secondary), var(--gold));
+            color: white;
+            font-weight: 800;
+            font-size: 12px;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .bhakti-title {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 15px;
+            margin-bottom: 2px;
+        }
+
+        .bhakti-desc {
+            font-size: 13.5px;
+            color: var(--text-main);
+            line-height: 1.65;
+        }
+
+        /* FAQ Card */
+        .faq-item {
+            border: 1px solid var(--border-card);
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            background: #fffaf5;
+        }
+
+        .faq-q {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .faq-q-badge {
+            background: var(--primary);
+            color: white;
+            font-size: 11.5px;
+            font-weight: 800;
+            padding: 1px 7px;
+            border-radius: 6px;
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        .faq-a {
+            font-size: 14px;
+            color: var(--text-main);
+            line-height: 1.75;
+            padding-left: 34px;
+            text-align: justify;
+        }
+
+        /* Prayer Card */
+        .prayer-card {
+            background: linear-gradient(135deg, #431407, #7c2d12, #c2410c);
+            color: white;
+            border-radius: 20px;
+            padding: 26px 20px;
+            text-align: center;
+            margin: 24px 0;
+            border: 2px solid var(--gold);
+            box-shadow: 0 10px 28px rgba(154, 52, 18, 0.3);
+        }
+
+        .prayer-card h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 21.5px;
+            color: #fde047;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+
+        .prayer-card p {
+            font-size: 14.5px;
+            line-height: 1.8;
+            color: #ffedd5;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        .prayer-salutation {
+            font-family: 'Cinzel', serif;
+            font-size: 19px;
+            color: #ffffff;
+            font-weight: 700;
+            margin-top: 12px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+            line-height: 1.6;
+        }
+
+        .disclaimer-note {
+            font-size: 12.5px;
+            font-style: italic;
+            color: var(--text-muted);
+            text-align: center;
+            margin-top: 16px;
+            line-height: 1.6;
+            background: #faf5ee;
+            padding: 12px 16px;
+            border-radius: 10px;
+            border: 1px dashed #e2d3c1;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 24px 10px 10px 10px;
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .footer-tag {
+            font-weight: 700;
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Hero Banner Image -->
+    <img class="hero-banner" 
+         src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/maa_shabri_banner.webp" 
+         onerror="this.onerror=null; this.src='images/maa_shabri_banner.webp';" 
+         alt="Maa Shabri & Lord Shri Rama – A Timeless Story of Pure Devotion and Love">
+
+    <!-- Header Card -->
+    <div class="header-card">
+        <div class="app-tag">Aranya Kanda • Navadha Bhakti</div>
+        <h1>The Story of Maa Shabri & Lord Shri Rama</h1>
+        <div class="devotional-chant">Shri Ram Jai Ram Jai Jai Ram • Jai Maa Shabri</div>
+        <p>
+            The story of Maa Shabri and Lord Shri Rama is one of the most moving and inspiring narratives in the Ramayana. It teaches us that pleasing the Divine does not require wealth, grandeur, or elaborate rituals—God longs solely for sincere love, reverence, and pure devotion.
+        </p>
+        <p>
+            Maa Shabri was a humble forest-dwelling devotee, yet her devotion was so profound that Lord Shri Rama Himself journeyed to her hermitage. With heartfelt love, Shabri offered berries to the Lord, and the Lord partook of them with immense joy.
+        </p>
+    </div>
+
+    <!-- Section 1: Early Life of Maa Shabri -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 1</span>
+            <span class="part-category">Compassion & Renunciation</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_1.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_1.webp';" 
+             alt="Early life of Maa Shabri embracing the path of compassion and devotion">
+        <h2 class="section-title">1. Early Life of Maa Shabri</h2>
+        <div class="section-desc">
+            <p>
+                In ancient times, there lived a young woman named Shabri in a forest-dwelling community. From childhood, her heart was naturally drawn toward compassion, selfless service, and righteousness.
+            </p>
+            <p>
+                According to popular tradition, as arrangements were being made for her wedding, she discovered that numerous animals were about to be sacrificed for the feast. Seeing this filled Shabri's gentle heart with deep sorrow, as she could not bear to see any living creature harmed.
+            </p>
+            <div class="highlight-notice">
+                Determined to leave behind worldly attachments, she resolved to walk the path of truth and devotion, leaving her home quietly and venturing deep into the forest.
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 2: Meeting Guru Sage Matanga -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 2</span>
+            <span class="part-category">Ashram Service & Guru Bhakti</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_2.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_2.webp';" 
+             alt="Maa Shabri humbly serving at the hermitage of Sage Matanga">
+        <h2 class="section-title">2. Meeting Guru Matanga Rishi</h2>
+        <div class="section-desc">
+            <p>
+                Wandering through the forest, Shabri eventually arrived at the sacred hermitage of Sage Matanga. She began serving the sage and his disciples tirelessly—sweeping the ashram grounds every morning, clearing thorns from the forest paths, fetching fresh water, and assisting with daily chores.
+            </p>
+            <p>
+                Moved by her selfless service and pure, simple nature, Sage Matanga was deeply pleased. Shabri accepted Sage Matanga as her spiritual preceptor and served him with complete reverence, while the sage taught her the essence of devotion, love, and remembrance of God.
+            </p>
+        </div>
+    </div>
+
+    <!-- Section 3: Sage Matanga's Message of Lord Rama's Arrival -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 3</span>
+            <span class="part-category">The Guru's Sacred Promise</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_3.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_3.webp';" 
+             alt="Sage Matanga foretelling the arrival of Lord Shri Rama to Shabri">
+        <h2 class="section-title">3. Guru Matanga Foretells Lord Rama's Arrival</h2>
+        <div class="section-desc">
+            <p>
+                As years passed, Sage Matanga reached the twilight of his earthly life. When Shabri realized her Guru was preparing to depart from the mortal world, she grew deeply sorrowful.
+            </p>
+            <div class="dialogue-box">
+                <span class="dialogue-speaker">Shabri:</span>
+                "Gurudev! Upon whom shall I lean after you depart? Whom should I serve?"
+            </div>
+            <div class="dialogue-box">
+                <span class="dialogue-speaker">Sage Matanga:</span>
+                "Daughter, do not grieve. One day, Lord Shri Rama Himself shall come to this very hermitage. Wait for Him with unwavering faith and devotion. His divine darshan will fulfill the purpose of your life."
+            </div>
+            <p>
+                Hearing her Guru's prophetic words filled Shabri's heart with hope and quiet joy. Even after Sage Matanga left his mortal body, Shabri continued dwelling in the ashram, faithfully awaiting Lord Shri Rama day after day.
+            </p>
+        </div>
+    </div>
+
+    <!-- Section 4: Shabri's Years-Long Wait -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 4</span>
+            <span class="part-category">A Lifetime of Sadhana</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_4.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_4.webp';" 
+             alt="Aged Maa Shabri sweeping the pathway and gathering berries every day in anticipation of Lord Rama">
+        <h2 class="section-title">4. Shabri's Years-Long Wait</h2>
+        <div class="section-desc">
+            <p>
+                Every single morning, Shabri woke early and swept the ashram courtyard, thinking, "Perhaps today Lord Shri Rama will arrive." She carefully cleared thorns and pebbles from the forest trail leading to her hut so that the Lord's tender feet would suffer no discomfort.
+            </p>
+            <p>
+                She gathered sweet wild fruits and berries from the trees, certain that one day the Lord would surely visit her humble dwelling. Decades passed and she grew old, yet her faith and devotion never wavered.
+            </p>
+            <div class="highlight-notice">
+                To others, it appeared simply as waiting—but to Shabri, that loving anticipation was the highest spiritual sadhana of her life.
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 5: Lord Rama and Lakshmana Arrive at Shabri's Ashram -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 5</span>
+            <span class="part-category">Arrival of the Beloved Lord</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_5.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_5.webp';" 
+             alt="Lord Shri Rama and Lakshmana arriving at Maa Shabri's hermitage">
+        <h2 class="section-title">5. Lord Shri Rama and Lakshmana Arrive at the Ashram</h2>
+        <div class="section-desc">
+            <p>
+                After Ravana abducted Maa Sita, Lord Shri Rama and Lakshmana wandered through the forests in search of Her. Journeying through the woodland near Mount Rishyamuka, their path led directly to Sage Matanga's hermitage.
+            </p>
+            <p>
+                Remembering her Guru's promise, the moment Shabri beheld Lord Shri Rama walking toward her hut, tears of pure bliss streamed down her face. Realizing her beloved Lord had finally arrived, she ran forward, bowed at His lotus feet, and welcomed Lord Shri Rama and Lakshmana with boundless love and reverence.
+            </p>
+        </div>
+    </div>
+
+    <!-- Section 6: Maa Shabri Offers Sweet Berries -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 6</span>
+            <span class="part-category">Offering of Guileless Love</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_6.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_6.webp';" 
+             alt="Maa Shabri joyfully offering sweet berries to Lord Shri Rama">
+        <h2 class="section-title">6. Maa Shabri Offers Sweet Berries to Lord Rama</h2>
+        <div class="section-desc">
+            <p>
+                Maa Shabri had lovingly gathered wild berries to welcome Lord Shri Rama. According to cherished Ramabhakti tradition, Shabri tasted each berry beforehand to ensure she offered only the sweetest ones to the Lord.
+            </p>
+            <p>
+                When Lord Shri Rama sat in her hut, Shabri presented those berries with overwhelming affection, and the Lord ate them with utter delight. Though Lakshmana looked on in astonishment, Lord Rama saw neither flaw nor impurity—He beheld only Shabri's guileless love and pure devotion. By accepting her humble gift, the Lord taught the entire world that in true devotion, the devotee's heartfelt sentiment (Bhava) matters above all else.
+            </p>
+            <div class="highlight-notice">
+                <strong>Note:</strong> The specific account of Shabri tasting the berries first is famously celebrated in popular devotional traditions inspired by the Ramcharitmanas. While the Valmiki Ramayana describes Shabri's warm welcome and offering of wild forest fruits, it does not detail the tasting episode in the same manner.
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 7: Lord Shri Rama Imparts Navadha Bhakti -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 7</span>
+            <span class="part-category">Ninefold Path of Devotion</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_7.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_7.webp';" 
+             alt="Lord Shri Rama imparting the sacred teachings of Navadha Bhakti to Maa Shabri">
+        <h2 class="section-title">7. Lord Rama Imparts the Teachings of Navadha Bhakti</h2>
+        <div class="section-desc">
+            <p style="margin-bottom: 14px;">
+                Deeply pleased by Maa Shabri's devotion, Lord Shri Rama imparted to her the timeless wisdom of <strong>Navadha Bhakti</strong> (the Nine Forms of Devotion), as narrated in the Ramcharitmanas:
+            </p>
+
+            <div class="bhakti-card"><div class="bhakti-num">1</div><div><div class="bhakti-title">First Bhakti – Satsang with Saints</div><div class="bhakti-desc">Associating with righteous saints and virtuous souls and imbibing noble wisdom from them.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">2</div><div><div class="bhakti-title">Second Bhakti – Love for Sacred Stories</div><div class="bhakti-desc">Delighting in listening to divine glories and lovingly speaking of the Lord's virtues.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">3</div><div><div class="bhakti-title">Third Bhakti – Selfless Service to the Guru</div><div class="bhakti-desc">Humbly serving the lotus feet of the spiritual Guru and honoring their teachings without pride.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">4</div><div><div class="bhakti-title">Fourth Bhakti – Guileless Singing of God's Praises</div><div class="bhakti-desc">Abandoning deceit and joyfully singing hymns (kirtan) celebrating the Lord's attributes.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">5</div><div><div class="bhakti-title">Fifth Bhakti – Mantra Japa & Unwavering Faith</div><div class="bhakti-desc">Chanting the holy Name of the Lord with unshakeable faith and trust.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">6</div><div><div class="bhakti-title">Sixth Bhakti – Self-Restraint & Virtuous Conduct</div><div class="bhakti-desc">Practicing control over the senses, living righteously, and showing deep respect toward saints.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">7</div><div><div class="bhakti-title">Seventh Bhakti – Seeing the Divine Everywhere</div><div class="bhakti-desc">Perceiving the entire universe as pervaded by the Supreme Lord and honoring saints above all.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">8</div><div><div class="bhakti-title">Eighth Bhakti – Contentment & Non-Judgment</div><div class="bhakti-desc">Remaining content with whatever one receives and refraining from finding faults in others.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">9</div><div><div class="bhakti-title">Ninth Bhakti – Simplicity & Complete Surrender</div><div class="bhakti-desc">Behaving with guileless simplicity toward all and placing total trust in the Lord.</div></div></div>
+
+            <div class="highlight-notice">
+                Lord Shri Rama assured Shabri that if a devotee sincerely practices even one of these nine forms of devotion, their entire life becomes sanctified.
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 8: Maa Shabri Receives the Lord's Blessing -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 8</span>
+            <span class="part-category">Divine Grace & Gratitude</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_8.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_8.webp';" 
+             alt="Lord Shri Rama blessing Maa Shabri in response to her lifelong devotion">
+        <h2 class="section-title">8. Maa Shabri Receives Lord Rama's Blessing</h2>
+        <div class="section-desc">
+            <p>
+                Lord Shri Rama bestowed His boundless grace upon Shabri, making her life utterly blessed. The very Lord for whose darshan she had dedicated her entire existence was now seated graciously before her eyes.
+            </p>
+            <p>
+                Bowing humbly before Lord Shri Rama, Shabri expressed heartfelt gratitude and recounted how she had waited all those years solely on the strength of her Guru's sacred word. Lord Rama praised her steadfast devotion and deep reverence for her Guru.
+            </p>
+        </div>
+    </div>
+
+    <!-- Section 9: Maa Shabri Attains Moksha -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 9</span>
+            <span class="part-category">Supreme Liberation (Moksha)</span>
+        </div>
+        <img class="section-image" 
+             src="https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/images/maa_shabri_9.webp" 
+             onerror="this.onerror=null; this.src='images/maa_shabri_9.webp';" 
+             alt="Maa Shabri attaining supreme liberation through Yogic fire with Lord Rama's permission">
+        <h2 class="section-title">9. Maa Shabri Attains Moksha</h2>
+        <div class="section-desc">
+            <p>
+                Having beheld Lord Shri Rama and received His sacred teachings, Maa Shabri's life reached complete fulfillment. According to Ramayana tradition, with the Lord's permission, she entered the yogic fire (Yogagni) to shed her mortal frame and attained supreme spiritual liberation (Param Gati).
+            </p>
+            <div class="highlight-notice">
+                Her pure devotion, reverence, and unshakeable faith in her Guru's words carried her directly to the eternal abode of the Lord—bringing her lifelong wait to a luminous fulfillment.
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 10: Spiritual Lessons -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 10</span>
+            <span class="part-category">Spiritual Lessons</span>
+        </div>
+        <h2 class="section-title">10. Spiritual Lessons from Maa Shabri's Katha</h2>
+        <div class="section-desc">
+            <p style="margin-bottom: 14px;">
+                The inspiring story of Maa Shabri and Lord Shri Rama offers profound lessons for our lives:
+            </p>
+
+            <div class="bhakti-card"><div class="bhakti-num">1</div><div><div class="bhakti-title">God Longs Only for Heartfelt Devotion (Bhava)</div><div class="bhakti-desc">The Divine needs neither wealth nor costly offerings; even the simplest gift offered with pure love is gladly accepted.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">2</div><div><div class="bhakti-title">True Devotion Knows No Caste or Social Distinction</div><div class="bhakti-desc">Shabri's life teaches us that devotion is measured by love and character, never by birth or social status.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">3</div><div><div class="bhakti-title">Have Faith in the Guru's Words</div><div class="bhakti-desc">Trusting completely in the promise of Guru Matanga Rishi, Shabri waited faithfully for years without doubt.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">4</div><div><div class="bhakti-title">Preserve Patience and Steadfast Trust</div><div class="bhakti-desc">No matter how difficult life becomes, never abandon a righteous purpose or faith in the Divine.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">5</div><div><div class="bhakti-title">Selfless Service Is a Radiant Form of Worship</div><div class="bhakti-desc">Shabri embraced devotion through humble, loving service at her Guru's hermitage.</div></div></div>
+            <div class="bhakti-card"><div class="bhakti-num">6</div><div><div class="bhakti-title">Simplicity and Love Are the Greatest Wealth</div><div class="bhakti-desc">Shabri possessed no palaces or treasures, yet her guileless love drew the Lord of the universe to her doorstep.</div></div></div>
+        </div>
+    </div>
+
+    <!-- Section 11: FAQs -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 11</span>
+            <span class="part-category">Common Questions (FAQs)</span>
+        </div>
+        <h2 class="section-title">11. Frequently Asked Questions (FAQs)</h2>
+
+        <div class="faq-item">
+            <div class="faq-q"><span class="faq-q-badge">Q1</span><span>Who was Maa Shabri?</span></div>
+            <div class="faq-a"><strong>Answer:</strong> Maa Shabri was a great devotee of Lord Shri Rama and a disciple of Sage Matanga, who spent her life faithfully awaiting the Lord's darshan.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q"><span class="faq-q-badge">Q2</span><span>Who was Shabri's Guru?</span></div>
+            <div class="faq-a"><strong>Answer:</strong> Her Guru was Sage Matanga (Matanga Rishi), who foretold the arrival of Lord Shri Rama at the hermitage.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q"><span class="faq-q-badge">Q3</span><span>What did Maa Shabri offer to Lord Rama?</span></div>
+            <div class="faq-a"><strong>Answer:</strong> According to beloved Ramabhakti tradition, Maa Shabri lovingly offered sweet wild berries to Lord Shri Rama.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q"><span class="faq-q-badge">Q4</span><span>Why did Lord Rama visit Shabri's ashram?</span></div>
+            <div class="faq-a"><strong>Answer:</strong> While searching the forests for Maa Sita, Lord Shri Rama and Lakshmana traveled near Mount Rishyamuka and visited Sage Matanga's hermitage, where Shabri awaited Him.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q"><span class="faq-q-badge">Q5</span><span>What is Navadha Bhakti?</span></div>
+            <div class="faq-a"><strong>Answer:</strong> Navadha Bhakti refers to the nine sacred forms of devotion taught by Lord Shri Rama to Shabri, described in the Aranya Kanda of the Ramcharitmanas.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q"><span class="faq-q-badge">Q6</span><span>How did Maa Shabri attain Moksha?</span></div>
+            <div class="faq-a"><strong>Answer:</strong> After receiving Lord Shri Rama's darshan and teachings, Maa Shabri attained supreme liberation by shedding her body in yogic fire (Yogagni), as described in Ramayana tradition.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q"><span class="faq-q-badge">Q7</span><span>In which scriptures is Shabri's story found?</span></div>
+            <div class="faq-a"><strong>Answer:</strong> The narrative of Maa Shabri appears in the Aranya Kanda of both the Valmiki Ramayana and Goswami Tulsidas's Shri Ramcharitmanas.</div>
+        </div>
+    </div>
+
+    <!-- Section 12: Prayer -->
+    <div class="prayer-card">
+        <h2>✨ 12. Prayer Inspired by Maa Shabri ✨</h2>
+        <p>
+            O Lord Shri Rama! Just as You accepted the pure love and sincere devotion of Maa Shabri, cultivate that same spirit of devotion and reverence within our lives. Cleanse our hearts of ego, arrogance, and prejudice.
+        </p>
+        <p>
+            Grant us the grace to honor our elders and teachers, serve others selflessly, and show compassion toward every living creature. May Your holy Name and devotion forever dwell within our hearts, inspiring us to walk the path of truth, love, and Dharma.
+        </p>
+        <div class="prayer-salutation">
+            Jai Shri Ram! 🙏<br>
+            Jai Bajrangbali!
+        </div>
+    </div>
+
+    <!-- Section 13: Essence -->
+    <div class="content-card">
+        <div class="badge-row">
+            <span class="part-number">Part 13</span>
+            <span class="part-category">Essence & Message</span>
+        </div>
+        <h2 class="section-title">13. Essence of Maa Shabri's Katha</h2>
+        <div class="section-desc">
+            <p>
+                The story of Maa Shabri reveals that the simplest and surest path to God is sincere devotion, love, and complete surrender. Shabri had neither wealth, nor royal palaces, nor worldly splendor—she possessed only unwavering love for Lord Shri Rama. Trusting her Guru's promise, she waited years for the Lord, and when He arrived, He joyfully accepted her humble berries and imparted the wisdom of Navadha Bhakti.
+            </p>
+            <div class="highlight-notice">
+                <strong>Central Message:</strong> Grand offerings are not needed to please the Lord; even the smallest act of devotion offered from a pure heart is infinitely dear to God.<br>
+                <strong>In devotion, love and surrender are the greatest wealth.</strong>
+            </div>
+            <p style="text-align: center; font-weight: 700; color: var(--primary); margin-top: 14px; font-size: 17px;">
+                Jai Shri Ram! 🙏
+            </p>
+        </div>
+    </div>
+
+    <div class="disclaimer-note">
+        <strong>Scriptural Reference:</strong> Valmiki Ramayana, Aranya Kanda; Shri Ramcharitmanas, Aranya Kanda. Presented in simple devotional prose; the episode of tasted berries reflects beloved Ramabhakti devotional tradition.
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p class="footer-tag">Bhavarth – The Sacred Confluence of Sanatana Wisdom, Festivals & Devotion</p>
+        <p>© 2026 Quantocore Solutions • All Rights Reserved</p>
+    </div>
+
+</div>
+
+</body>
+</html>
