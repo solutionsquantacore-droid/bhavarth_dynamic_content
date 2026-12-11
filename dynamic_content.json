@@ -144,6 +144,14 @@
     "enabled": false
   },
   {
+    "title_hindi": "श्री महाकालेश्वर ज्योतिर्लिंग की संपूर्ण कथा",
+    "title": "The sacred story of Shri Mahakaleshwar",
+    "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/mahakaal_baba_katha_en.html",
+    "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/mahakaal_baba_katha_hi.html",
+    "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/mahakaal_baba_banner.webp",
+    "enabled": true
+  },
+  {
     "title_hindi": "माता शबरी और भगवान श्रीराम की कथा",
     "title": "The sacred story of Maa Shabri",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/maa_shabri_katha_en.html",
