@@ -146,6 +146,8 @@
   {
     "title_hindi": "श्री महाकालेश्वर ज्योतिर्लिंग की संपूर्ण कथा",
     "title": "The sacred story of Shri Mahakaleshwar",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Mahakaal_Baba/mahakaal_baba_katha_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Mahakaal_Baba/mahakaal_baba_katha_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/mahakaal_baba_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/mahakaal_baba_katha_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/mahakaal_baba_banner.webp",
