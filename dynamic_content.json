@@ -98,6 +98,8 @@
   {
     "title_hindi": "करवा चौथ व्रत: संपूर्ण जानकारी",
     "title": "Karwa Chauth Fast: Complete Information",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Karwa_Chauth/karwa_chauth_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Karwa_Chauth/karwa_chauth_hi.json", 
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/karwa_chauth_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/karwa_chauth_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/karwa_chauth_banner.webp",
@@ -106,6 +108,8 @@
   {
     "title_hindi": "अहोई अष्टमी व्रत – संपूर्ण जानकारी",
     "title": "Ahoi Ashtami Vrat – Complete Information",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Ahoi_Ashtami/ahoi_ashthami_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Ahoi_Ashtami/ahoi_ashthami_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/ahoi_ashthami_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/ahoi_ashthami_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/ahoi_ashthami_banner.webp",
@@ -130,6 +134,8 @@
   {
     "title_hindi": "दीपावली महापर्व – संपूर्ण उत्सव एवं पावन कथा",
     "title": "Diwali Celebration: The Divine Festival",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Diwali/diwali_celebration_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Diwali/diwali_celebration_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/diwali_celebration_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/diwali_celebration_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/diwali_banner.webp",
@@ -138,6 +144,8 @@
   {
     "title_hindi": "देव दीपावली महापर्व – संपूर्ण उत्सव एवं पावन कथा",
     "title": "Dev Diwali Celebration: The Divine Festival",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Dev_Diwali/dev_diwali_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Dev_Diwali/dev_diwali_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/dev_diwali_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/dev_diwali_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/dev_diwali_banner.webp",
@@ -246,8 +254,8 @@
   {
     "title": "The 51 Shakti Peethas of Mata Sati",
     "title_hindi": "माता सती के 51 शक्ति पीठ",
-    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
-    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Shakti_Peeth/shakti_peeth_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Shakti_Peeth/shakti_peeth_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/shakti_peeth_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/shakti_peeth_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/shakti_peeth.webp",
@@ -256,8 +264,8 @@
   {
     "title": "The 12 Jyotirlinga",
     "title_hindi": "12 ज्योतिर्लिंग",
-    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
-    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Jyotirlings/jyotirlinga_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Jyotirlings/jyotirlinga_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/jyotirlinga_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/jyotirlinga_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/jyotirlingas.webp",
@@ -266,8 +274,8 @@
   {
     "title": "Sacred Scriptures",
     "title_hindi": "पवित्र ग्रंथ",
-    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
-    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Sacred_Scriptures/sacred_knowledge_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Sacred_Scriptures/sacred_knowledge_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/sacred_knowledge_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/sacred_knowledge_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/sacred_knowledge.webp",
@@ -276,8 +284,8 @@
   {
     "title": "Surprising & Knowledge-Rich Facts",
     "title_hindi": "रोचक और ज्ञानवर्धक तथ्य",
-    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
-    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Hindu_Facts/30_hindu_facts_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Hindu_Facts/30_hindu_facts_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/30_hindu_facts_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/30_hindu_facts_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/knowledge_fact_surprise.webp",
@@ -286,8 +294,8 @@
   {
     "title": "Amazing Forms of Shri Krishna",
     "title_hindi": "भगवान श्री कृष्ण के अद्भुत स्वरूप",
-    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
-    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Kanha_Ji_Names/kanha_ji_names_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Kanha_Ji_Names/kanha_ji_names_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/kanha_ji_names_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/kanha_ji_names_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/kanha_ji_names.webp",
