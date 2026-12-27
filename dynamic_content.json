@@ -156,6 +156,8 @@
   {
     "title_hindi": "माता शबरी और भगवान श्रीराम की कथा",
     "title": "The sacred story of Maa Shabri",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Maa_Shabri_Katha/maa_shabri_katha_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Maa_Shabri_Katha/maa_shabri_katha_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/maa_shabri_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/maa_shabri_katha_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/maa_shabri_banner.webp",
@@ -164,6 +166,8 @@
   {
     "title_hindi": "माँ चामुण्डा की पवित्र कथा",
     "title": "The sacred story of Maa Chamunda",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Chand_Mund_Katha/chand_mund_katha_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Chand_Mund_Katha/chand_mund_katha_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/chand_mund_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/chand_mund_katha_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/chand_mund_banner.webp",
@@ -172,6 +176,8 @@
   {
     "title_hindi": "गजेंद्र मोक्ष की कथा",
     "title": "The Katha of Gajendra Moksha",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Gajendra_Katha/gajendra_katha_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Gajendra_Katha/gajendra_katha_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/gajendra_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/gajendra_katha_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/gajendra_katha_banner.webp",
@@ -180,6 +186,8 @@
   {
     "title_hindi": "वीरभद्र और माँ काली की पावन कथा",
     "title": "The Sacred Katha of Veerabhadra & Maa Kali",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Maa_Kali/veerbhadra_kali_maa_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Maa_Kali/veerbhadra_kali_maa_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/veerbhadra_kali_maa_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/veerbhadra_kali_maa_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/veerbhadra_kali_maa_banner.webp",
@@ -188,6 +196,8 @@
   {
     "title_hindi": "माँ बगलामुखी माता की पावन कथा",
     "title": "The Sacred Katha of Maa Baglamukhi",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Maa_Baglamukhi/baglamukhi_mata_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Maa_Baglamukhi/baglamukhi_mata_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/baglamukhi_mata_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/baglamukhi_mata_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/baglamukhi_mata_banner.webp",
@@ -196,6 +206,8 @@
   {
     "title_hindi": "भगवान नरसिंह की संपूर्ण कथाा",
     "title": "The Legend of Lord Narasimha",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Bhagwan_Narsingh/bhagwan_narsingh_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Bhagwan_Narsingh/bhagwan_narsingh_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/bhagwan_narsingh_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/bhagwan_narsingh_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/narsingh_bhagwan_banner.webp",
@@ -204,6 +216,8 @@
   {
     "title_hindi": "श्री बद्रीनाथ धाम की दिव्य कथा",
     "title": "The Legend of Shree Badrinath",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Badrinath/badrinath_katha_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Badrinath/badrinath_katha_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/badrinath_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/badrinath_katha_hi.html",
     "image_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/thumbnails/badrinath_banner_new.webp",
@@ -212,6 +226,8 @@
   {
     "title_hindi": "केदारनाथ धाम की अमर गाथा",
     "title": "The Legend of Kedarnath",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Kedarnath_Katha/kedarnath_katha_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Kedarnath_Katha/kedarnath_katha_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/kedarnath_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/kedarnath_katha_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/images/kedarnath_banner.webp",
@@ -220,6 +236,8 @@
   {
     "title_hindi": "माँ वैष्णो देवी की पावन कथा",
     "title": "The Sacred Legend of Maa Vaishno Devi",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Maa_Vaishno_Devi/vaishno_devi_mata_katha_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Maa_Vaishno_Devi/vaishno_devi_mata_katha_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/vaishno_devi_mata_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/vaishno_devi_mata_katha_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/vaishno_devi_mata_banner.webp",
@@ -228,6 +246,8 @@
   {
     "title": "The 51 Shakti Peethas of Mata Sati",
     "title_hindi": "माता सती के 51 शक्ति पीठ",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/shakti_peeth_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/shakti_peeth_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/shakti_peeth.webp",
@@ -236,6 +256,8 @@
   {
     "title": "The 12 Jyotirlinga",
     "title_hindi": "12 ज्योतिर्लिंग",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/jyotirlinga_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/jyotirlinga_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/jyotirlingas.webp",
@@ -244,6 +266,8 @@
   {
     "title": "Sacred Scriptures",
     "title_hindi": "पवित्र ग्रंथ",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/sacred_knowledge_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/sacred_knowledge_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/sacred_knowledge.webp",
@@ -252,6 +276,8 @@
   {
     "title": "Surprising & Knowledge-Rich Facts",
     "title_hindi": "रोचक और ज्ञानवर्धक तथ्य",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/30_hindu_facts_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/30_hindu_facts_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/knowledge_fact_surprise.webp",
@@ -260,6 +286,8 @@
   {
     "title": "Amazing Forms of Shri Krishna",
     "title_hindi": "भगवान श्री कृष्ण के अद्भुत स्वरूप",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/kanha_ji_names_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/kanha_ji_names_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/kanha_ji_names.webp",
@@ -268,6 +296,8 @@
   {
     "title": "The Mystery of Hindu Symbols",
     "title_hindi": "हिंदू धर्म के प्रतीकों का रहस्य",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Hindu_Symbols/hindu_symbols_secrets_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Hindu_Symbols/hindu_symbols_secrets_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/hindu_symbols_secrets_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/hindu_symbols_secrets_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/hindu_dharam_secret_banner.webp",
@@ -276,6 +306,8 @@
   {
     "title": "Amazing Mythological Tales",
     "title_hindi": "अद्भुत पौराणिक कथाएँ",
+    "json_en": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Rochak_Katha/rochak_katha_en.json",
+    "json_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/json_files/Rochak_Katha/rochak_katha_hi.json",
     "content_url": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/rochak_katha_en.html",
     "content_url_hindi": "https://solutionsquantacore-droid.github.io/bhavarth_dynamic_content/html_files/rochak_katha_hi.html",
     "image_url": "https://github.com/solutionsquantacore-droid/bhavarth_dynamic_content/blob/main/thumbnails/rochak_katha_banner.webp",
